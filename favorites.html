@@ -32,15 +32,18 @@ img{display:block;max-width:100%}
 .label{font-family:'Cormorant Garamond',serif;letter-spacing:.3em;color:var(--sea);font-size:.85rem;text-transform:uppercase}
 h1{font-family:'Shippori Mincho',serif;font-size:1.7rem;font-weight:600;margin:4px 0 8px}
 .pr{font-size:.72rem;color:#9a958a;margin:10px 0 0}
-.item{min-width:0;overflow:hidden;background:var(--white);border-radius:18px;padding:16px;box-shadow:0 4px 24px rgba(26,40,56,.06)}
+.item{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:var(--white);border-radius:18px;padding:16px;box-shadow:0 4px 24px rgba(26,40,56,.06)}
 .item h2{font-family:'Shippori Mincho',serif;font-size:1.05rem;margin-bottom:10px;line-height:1.5}
-.item img{width:100%;height:200px;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.item img{width:100%;height:220px;object-fit:contain;background:#fbf8f1;border-radius:12px;margin-bottom:12px}
 .item p{margin-bottom:12px;font-size:.92rem}
 .foot{text-align:center;color:var(--ink-soft);margin-top:48px;font-size:.9rem}
 .foot a{color:var(--sea-deep)}
 .item .easyLink-box{max-width:100%!important;width:100%!important;box-sizing:border-box;padding:12px!important}
 .item .easyLink-box div.easyLink-info p.easyLink-info-btn a{width:100%!important;box-sizing:border-box}
 .item .easyLink-box div.easyLink-img{display:none!important}
+.item .easyLink-box{border:none!important;padding:0!important;margin-top:auto}
+.item .easyLink-info-name,.item .easyLink-info-maker,.item .easyLink-info-model{display:none!important}
+.item .easyLink-info{width:100%}
 </style>
 </head>
 <body>
